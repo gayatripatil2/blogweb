@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextWave AI Blog</title>
+  <meta name="description" content="Latest discoveries and news in AI technology, machine learning, and innovation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container header-inner">
+      <a class="brand" href="#home">NextWave AI</a>
+      <nav class="navigation" aria-label="Primary navigation">
+        <a href="#trends">Trends</a>
+        <a href="#insights">Insights</a>
+        <a href="#research">Research</a>
+        <a href="#subscribe">Subscribe</a>
+      </nav>
+      <div class="header-actions">
+        <button id="menuToggle" class="menu-toggle" aria-label="Open menu">☰</button>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="#trends">Trends</a>
+      <a href="#insights">Insights</a>
+      <a href="#research">Research</a>
+      <a href="#subscribe">Subscribe</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Discoveries & Future Technology</p>
+          <h1>Breaking the frontier of intelligent systems and modern innovation.</h1>
+          <p>Explore curated thought leadership, research highlights, and hands-on case studies for AI builders, strategists, and future-focused teams.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#featured">Read Latest</a>
+            <a class="button secondary" href="#subscribe">Join Newsletter</a>
+          </div>
+        </div>
+        <div class="hero-cards">
+          <article class="feature-card">
+            <span class="card-label">Featured</span>
+            <h2>AI Agents for Smarter Workflows</h2>
+            <p>How autonomous assistants are reshaping developer productivity and hybrid business models.</p>
+          </article>
+          <article class="feature-card soft">
+            <h3>Latest Release</h3>
+            <p>Discover the newest generative models powering personalized search and creative collaboration.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="section-block intro-block">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Latest Insights</p>
+          <h2>Top stories from the AI innovation ecosystem</h2>
+          <p>Stay ahead with concise breakdowns of breakthroughs, strategy, and the newest tools shaping the future.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container card-grid" id="trends">
+      <article class="blog-card">
+        <div class="card-header">
+          <span>AI Trends</span>
+          <time datetime="2026-07-14">July 14, 2026</time>
+        </div>
+        <h3>Multimodal AI is transitioning from research to enterprise production</h3>
+        <p>New cross-domain models are enabling richer workflows, blending text, images, and live data for smarter automation.</p>
+        <a class="card-link" href="#">Read article →</a>
+      </article>
+      <article class="blog-card">
+        <div class="card-header">
+          <span>Research</span>
+          <time datetime="2026-07-12">July 12, 2026</time>
+        </div>
+        <h3>Reinforcement learning breakthroughs for adaptive decision systems</h3>
+        <p>Explore how modern RL architectures are being applied to business optimization, robotics, and risk management.</p>
+        <a class="card-link" href="#">Read article →</a>
+      </article>
+      <article class="blog-card">
+        <div class="card-header">
+          <span>Product</span>
+          <time datetime="2026-07-10">July 10, 2026</time>
+        </div>
+        <h3>Building secure generative AI experiences in regulated industries</h3>
+        <p>Learn the design and compliance patterns that make AI adoption viable for finance, healthcare, and public sector.</p>
+        <a class="card-link" href="#">Read article →</a>
+      </article>
+    </section>
+
+    <section id="insights" class="section-block dark-block">
+      <div class="container insights-grid">
+        <div class="insight-copy">
+          <p class="eyebrow">Deep Dive</p>
+          <h2>Why explainability matters as models become part of critical decisions.</h2>
+          <p>Trustworthy AI requires transparency, strong evaluation, and real-world performance metrics. We'll cover practical methods for teams building high-impact systems.</p>
+          <a class="button primary" href="#research">Explore research</a>
+        </div>
+        <div class="insight-stats">
+          <div class="stat-card">
+            <strong>80%</strong>
+            <p>of teams prioritize model explainability alongside accuracy.</p>
+          </div>
+          <div class="stat-card">
+            <strong>5x</strong>
+            <p>faster insight delivery using AI-assisted analysis workflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="container split-block">
+      <div class="split-content">
+        <div>
+          <p class="eyebrow">Research Spotlight</p>
+          <h2>The next generation of responsible AI systems</h2>
+          <p>From federated learning to prompt governance, discover the design principles powering safer, more adaptable intelligence.</p>
+        </div>
+        <div class="split-actions">
+          <div class="metric">
+            <span>Rapid adoption</span>
+            <strong>47%</strong>
+          </div>
+          <div class="metric">
+            <span>Industry coverage</span>
+            <strong>12 sectors</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="subscribe" class="section-block newsletter-block">
+      <div class="container newsletter-grid">
+        <div>
+          <p class="eyebrow">Newsletter</p>
+          <h2>Subscribe for weekly AI updates and research briefs</h2>
+          <p>Receive concise prompts, trend reviews, and tool recommendations directly in your inbox.</p>
+        </div>
+        <form id="subscribeForm" class="subscribe-form" novalidate>
+          <label for="emailInput">Email address</label>
+          <input id="emailInput" type="email" placeholder="you@example.com" required />
+          <button type="submit" class="button primary">Subscribe</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© 2026 NextWave AI. Crafted for innovators and decision-makers exploring the future of intelligence.</p>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#trends">Articles</a>
+      <a href="#research">Research</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
